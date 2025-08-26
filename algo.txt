@@ -1,0 +1,34 @@
+Algorithme : Checkpoint
+
+Var
+   i, j, k, a : int
+   ch : chaîne
+Début
+   Répéter
+      écrire ("donner une chaîne de caractères")
+      lire (ch)
+   jusqu’à (ch ≠ "" et ch[long(ch)-1] = '.')
+
+   i = 0
+   Tant que (ch[i] ≠ '.') faire
+      i = i + 1
+   Fin Tant que
+
+   écrire ("length of sentence is", i+1)
+Pour j de 0 à i faire
+      si (ch[j] = " ") faire
+         a = a + 1
+      Finsi
+   FinPour
+
+   écrire ("Number of words in this sentence is", a)
+
+   k = 0
+   Pour l de 0 à i faire
+      si (Majus(ch[l]) ∈ [ 'A', 'E', 'I', 'O', 'U' ]) 
+         faire k = k + 1
+      Finsi
+   FinPour
+
+   écrire ("The number of vowels in the sentence is", k)
+fin
